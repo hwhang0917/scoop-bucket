@@ -1,0 +1,44 @@
+{
+    "version": "0.18.0",
+    "description": "Private, local archive and viewer for .eml email files",
+    "homepage": "https://hwhang0917.github.io/local-eml/",
+    "license": "GPL-3.0-only",
+    "notes": [
+        "Start Local Eml from the Start menu, or run 'local-eml'.",
+        "To start it when you sign in, run 'local-eml install'.",
+        "Quit Local Eml before 'scoop update local-eml'."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/hwhang0917/local-eml/releases/download/v0.18.0/local-eml-windows-amd64.exe#/local-eml.exe",
+            "hash": "8bfda66d0dee9819daa02aab31ab6366d78da39034bb4ae413c2bdc35d6bf20a"
+        },
+        "arm64": {
+            "url": "https://github.com/hwhang0917/local-eml/releases/download/v0.18.0/local-eml-windows-arm64.exe#/local-eml.exe",
+            "hash": "86942b8d63f6c0dcb42e4087ffd141a556e1f55e4f9ef23f5911a4fe94c30584"
+        }
+    },
+    "bin": "local-eml.exe",
+    "shortcuts": [
+        [
+            "local-eml.exe",
+            "Local Eml"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/hwhang0917/local-eml"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/hwhang0917/local-eml/releases/download/v$version/local-eml-windows-amd64.exe#/local-eml.exe"
+            },
+            "arm64": {
+                "url": "https://github.com/hwhang0917/local-eml/releases/download/v$version/local-eml-windows-arm64.exe#/local-eml.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}

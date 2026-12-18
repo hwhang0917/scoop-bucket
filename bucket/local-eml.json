@@ -1,5 +1,5 @@
 {
-    "version": "0.21.0",
+    "version": "0.22.0",
     "description": "Private, local archive and viewer for .eml email files",
     "homepage": "https://local-eml.runfridge.dev/",
     "license": "GPL-3.0-only",
@@ -10,12 +10,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/hwhang0917/local-eml/releases/download/v0.21.0/local-eml-windows-amd64.exe#/local-eml.exe",
-            "hash": "c0f4a4bff607b822539e9a608c2a795d646bfbda3232a06392094d49ea0619e7"
+            "url": "https://github.com/hwhang0917/local-eml/releases/download/v0.22.0/local-eml-windows-amd64.exe#/local-eml.exe",
+            "hash": "2d5ac061f163a24e011a2bd2d07a1a6dad3e298944c5b817669a57379d0c1c24"
         },
         "arm64": {
-            "url": "https://github.com/hwhang0917/local-eml/releases/download/v0.21.0/local-eml-windows-arm64.exe#/local-eml.exe",
-            "hash": "54eda7a0b70e273f6b05f5ea7884200146076e00489c64f082892e61939a7a69"
+            "url": "https://github.com/hwhang0917/local-eml/releases/download/v0.22.0/local-eml-windows-arm64.exe#/local-eml.exe",
+            "hash": "8d4399750046b24648faa167fd6792146a1f267156ebf93bdb1db5652a4a83ef"
         }
     },
     "bin": "local-eml.exe",
